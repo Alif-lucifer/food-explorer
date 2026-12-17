@@ -2,7 +2,7 @@
 
 Food Explorer is a meal search website. The user types the name of a food, and the site shows matching meals with a photo and full cooking instructions. The meal data comes from [TheMealDB](https://www.themealdb.com/api.php), a free recipe API.
 
-**Live site:** [foodexploreralif.netlify.app](https://foodexploreralif.netlify.app/)
+**Live site:** [food-explorer-mocha.vercel.app](https://food-explorer-mocha.vercel.app/)
 
 ## Features
 
